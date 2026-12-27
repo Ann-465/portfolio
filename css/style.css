@@ -75,13 +75,16 @@ h1, h2, h3, h4, h5, h6 {
   background: #b7c2c2; }
 
 html,
-body,
-#colorlib-page {
-    background-color:#FCFBBD;
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #EBDE98;
 }
 
 #colorlib-page {
   position: relative;
+  width: 100%;
+  min-height: 100vh;
   background-color:#EBDE98;
   -webkit-transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   -moz-transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
